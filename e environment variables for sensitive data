@@ -1,0 +1,6 @@
+[33m69513d8[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Remove secrets and use environment variables
+[33m1c5d9c9[m POC envio de mensagens para fila no Azure ServiceBus
+[33m3db4402[m Removendo .env e adicionando .gitignore
+[33m872f76c[m Removendo .env e adicionando .gitignore
+[33mb8110f6[m Removendo .env e adicionando .gitignore
+[33m340471a[m POC-ServiceBus
